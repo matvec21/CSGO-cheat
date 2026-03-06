@@ -1,0 +1,228 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Файлы исходного кода">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Заголовочные файлы">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Файлы ресурсов">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Заголовочные файлы\trash">
+      <UniqueIdentifier>{fefd2f1a-d9b3-42f4-b0c7-efaf8f2d4c0b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы исходного кода\hacks">
+      <UniqueIdentifier>{1eb72d95-6014-4ddf-aad9-7afe6354172d}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="thread.cpp">
+      <Filter>Файлы исходного кода</Filter>
+    </ClCompile>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>Файлы исходного кода</Filter>
+    </ClCompile>
+    <ClCompile Include="Interfaces.cpp">
+      <Filter>Файлы исходного кода</Filter>
+    </ClCompile>
+    <ClCompile Include="hooks.cpp">
+      <Filter>Файлы исходного кода</Filter>
+    </ClCompile>
+    <ClCompile Include="vmtmanager.cpp">
+      <Filter>Файлы исходного кода</Filter>
+    </ClCompile>
+    <ClCompile Include="bunnyhop.cpp">
+      <Filter>Файлы исходного кода\hacks</Filter>
+    </ClCompile>
+    <ClCompile Include="aimbot.cpp">
+      <Filter>Файлы исходного кода\hacks</Filter>
+    </ClCompile>
+    <ClCompile Include="Math.cpp">
+      <Filter>Файлы исходного кода\hacks</Filter>
+    </ClCompile>
+    <ClCompile Include="cliententity.cpp">
+      <Filter>Файлы исходного кода</Filter>
+    </ClCompile>
+    <ClCompile Include="autowall.cpp">
+      <Filter>Файлы исходного кода\hacks</Filter>
+    </ClCompile>
+    <ClCompile Include="antiaim.cpp">
+      <Filter>Файлы исходного кода\hacks</Filter>
+    </ClCompile>
+    <ClCompile Include="movefix.cpp">
+      <Filter>Файлы исходного кода\hacks</Filter>
+    </ClCompile>
+    <ClCompile Include="keyvalues.cpp">
+      <Filter>Файлы исходного кода</Filter>
+    </ClCompile>
+    <ClCompile Include="chams_end.cpp">
+      <Filter>Файлы исходного кода\hacks</Filter>
+    </ClCompile>
+    <ClCompile Include="glow.cpp">
+      <Filter>Файлы исходного кода\hacks</Filter>
+    </ClCompile>
+    <ClCompile Include="ESP.cpp">
+      <Filter>Файлы исходного кода\hacks</Filter>
+    </ClCompile>
+    <ClCompile Include="render.cpp">
+      <Filter>Файлы исходного кода\hacks</Filter>
+    </ClCompile>
+    <ClCompile Include="skinchanger.cpp">
+      <Filter>Файлы исходного кода\hacks</Filter>
+    </ClCompile>
+    <ClCompile Include="moonwalk.cpp">
+      <Filter>Файлы исходного кода\hacks</Filter>
+    </ClCompile>
+    <ClCompile Include="spreadcrosshair.cpp">
+      <Filter>Файлы исходного кода\hacks</Filter>
+    </ClCompile>
+    <ClCompile Include="bullet_tracers.cpp">
+      <Filter>Файлы исходного кода\hacks</Filter>
+    </ClCompile>
+    <ClCompile Include="gameevents.cpp">
+      <Filter>Файлы исходного кода\hacks</Filter>
+    </ClCompile>
+    <ClCompile Include="rock.cpp">
+      <Filter>Файлы исходного кода</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Interfaces.h">
+      <Filter>Заголовочные файлы</Filter>
+    </ClInclude>
+    <ClInclude Include="hooks.h">
+      <Filter>Заголовочные файлы</Filter>
+    </ClInclude>
+    <ClInclude Include="hacks.h">
+      <Filter>Заголовочные файлы</Filter>
+    </ClInclude>
+    <ClInclude Include="offsets.h">
+      <Filter>Заголовочные файлы</Filter>
+    </ClInclude>
+    <ClInclude Include="definitions.h">
+      <Filter>Заголовочные файлы</Filter>
+    </ClInclude>
+    <ClInclude Include="cliententity.h">
+      <Filter>Заголовочные файлы</Filter>
+    </ClInclude>
+    <ClInclude Include="baseclient.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="basehandle.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="clientnetworkable.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="collideable.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="color.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="engineclient.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="entitylist.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="getvfunc.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="imports.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="material.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="modelrender.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="panel.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="trace.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="usercmd.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="vector3.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="viewsetup.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="vmtmanager.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="basecombatweapon.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="enginetrace.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="handleentity.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="physprops.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="globalsbase.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="materialsystem.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="renderable.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="clientunknown.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="keyvalues.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="findpattern.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="surface.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="vector2.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="effects.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="modelinfo.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="sequencefix.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="cvar.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="Debugoverlay.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="enginesound.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="utlvector3.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="gameevents.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+    <ClInclude Include="gameevent.h">
+      <Filter>Заголовочные файлы\trash</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
